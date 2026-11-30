@@ -24,6 +24,15 @@ cask "yaw" do
   # message instead.
   depends_on arch: :arm64
 
+  # macOS 13 (Ventura) or newer. Yaw runs on Electron 45, and Electron 44
+  # dropped macOS 12, so a build installed there does not launch. The app's own
+  # updater refuses below Darwin 22 for the same reason
+  # (isMacBelowElectronFloor, src/auto-updater.ts); this makes `brew install`
+  # and `brew upgrade` refuse with Homebrew's own message as well.
+  # Bare symbol = minimum release ("Setting a minimum macOS release" in
+  # Homebrew's Cask Cookbook); the old ">= :sym" string form is undocumented.
+  depends_on macos: :ventura
+
   app "yaw.app"
 
   # yaw is ad-hoc signed, not notarized, so Homebrew's download-quarantine bit
