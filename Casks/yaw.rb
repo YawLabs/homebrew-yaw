@@ -1,6 +1,6 @@
 cask "yaw" do
-  version "2.2.26"
-  sha256 "447dcea4ecd4ebcb7fc30ad5a94b0fcc562599f47669650dc2558fbd908a82e9"
+  version "2.2.27"
+  sha256 "7e6fdd66646a7fe5a41293fa07257ed25cf7ae35b8dff1d128af08abeb9059bc"
 
   url "https://downloads.yaw.sh/yaw-darwin-arm64-#{version}.zip"
   name "yaw"
