@@ -1,19 +1,19 @@
 class Oam < Formula
   desc "JavaScript/TypeScript runtime on Rust and V8, for TypeScript and MCP servers"
   homepage "https://oamjs.org"
-  url "https://github.com/YawLabs/oam/releases/download/v0.27.0/oam-x86_64-unknown-linux-gnu", using: :nounzip
-  version "0.27.0"
-  sha256 "42395e5167044dd1eddf70cf703b779fe57a457e9c088ca21a93967323dd7bfd"
+  url "https://github.com/YawLabs/oam/releases/download/v0.28.0/oam-x86_64-unknown-linux-gnu", using: :nounzip
+  version "0.28.0"
+  sha256 "964dd74423f4e86df6eb7ddaf479bfe690f43301a2d5b675389d909435b6c320"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/YawLabs/oam/releases/download/v0.27.0/oam-aarch64-apple-darwin", using: :nounzip
-      sha256 "c59ddd97adfeead7c1d8e573147a644d16cf6ecd34c405a5a2f8adbeabf79261"
+      url "https://github.com/YawLabs/oam/releases/download/v0.28.0/oam-aarch64-apple-darwin", using: :nounzip
+      sha256 "5eb2cf042036801d275eae65ad86958279d334d1c36df151cbe7eac4148d268d"
     end
     on_intel do
-      url "https://github.com/YawLabs/oam/releases/download/v0.27.0/oam-x86_64-apple-darwin", using: :nounzip
-      sha256 "e2b5654a7a729638b67beb12523bb09cf4978316238e56406f7e24aff5287ee4"
+      url "https://github.com/YawLabs/oam/releases/download/v0.28.0/oam-x86_64-apple-darwin", using: :nounzip
+      sha256 "45ba96e51084a8d114f037c33c3b79293935e0f838059c35a44430a318b57785"
     end
   end
 
